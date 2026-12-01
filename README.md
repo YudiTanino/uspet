@@ -65,7 +65,7 @@ The firmware (`uspet.ino`) runs two FreeRTOS tasks that communicate through a qu
 
 ```mermaid
 stateDiagram
-    direction LR
+    direction TB
     state "Valve closed" as Closed
     state "Valve open (manual)" as OpenManual
     state "Valve open (automatic)" as OpenAuto
